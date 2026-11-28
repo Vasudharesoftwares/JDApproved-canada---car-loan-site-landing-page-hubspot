@@ -1,25 +1,25 @@
-# JDApproved Landing Page — Concept Demo
+# JDApproved Vehicle Financing Landing Page — Concept Demo
 
-This is an independent, static website concept for discussion only. It is not an official JDApproved website and has not been approved by JDApproved or Jelani Daniel.
+An independent, static concept for a Canadian vehicle-financing lead-generation landing page.
 
-## Run locally
-Open `index.html` in a browser, or from this folder run:
+## Audience
+People in Ontario who have **completed a consumer proposal**. The page is not written for people whose proposals are still active.
+
+## Demo features
+- Responsive landing page with automotive photography.
+- Focused educational content and a sample PDF preparation checklist.
+- Lead form with separate required checklist-delivery consent and optional marketing-contact consent.
+- Client-side validation and a sample thank-you/download state.
+- No network form submission, cookies, local storage, HubSpot connection, or collection of personal information.
+
+## Important
+This is not an official JDApproved website or approved financing offer. The brand presentation, checklist, privacy language, consent language, and workflow must be reviewed and approved by JDApproved before live use. The sample guide is general educational information only. Lender requirements and eligibility vary.
+
+The hero photograph is by Rob Wingate and is used from Unsplash under the Unsplash License. It is loaded from Unsplash at runtime.
+
+## Local preview
+Open `index.html` in a browser, or run:
 ```bash
 python3 -m http.server 8080
 ```
 Then visit http://localhost:8080.
-
-## Demo behaviour
-- Responsive landing page with a sample consumer-proposal vehicle-financing checklist offer.
-- Form validates required fields and displays a thank-you state.
-- The form intentionally does not transmit, store, or send any submitted information.
-- Sample PDF is in `assets/jdapproved-vehicle-financing-checklist.pdf`.
-
-## Before any live use
-1. Get JDApproved approval for all copy, branding, checklist requirements, legal wording, contact details and privacy/consent language.
-2. Confirm the existing Hostinger setup and preferred deployment path.
-3. Connect a client-approved HubSpot form/API and automation securely; never expose private tokens in browser code.
-4. Add the client's approved privacy policy, consent language, analytics and production form handling.
-5. Replace this demo PDF with a client-approved resource.
-
-No HubSpot, Hostinger, analytics, or third-party form integration is configured.
